@@ -3,7 +3,7 @@ Serve aiuto durante l'utilizzo del programma? La risposta è sempre qui!
 
 Per qualsiasi crash/errore o per richieste di funzioni, creare un nuovo thread nella sezione Issues.
 
-_Aggiornato a 4.1.0_
+_Aggiornato a 4.2_
 ## 1. Operazioni di spostamento/copia/backup
 ### 1.1 Spostamento / Copia
 Lo spostamento e la copia dei file sono le funzioni base e principali del programma.
@@ -57,6 +57,14 @@ Dopo che si è fatta la prima operazione di spostamento / copia, se si seleziona
 > I **tipi di file collegati** alla cartella sono tutti i file che verranno spostati all'interno di essa. Ad es: se una cartella ha come file collegati .exe e .txt, tutti i file con queste estensioni verranno spostati in questa cartella.
 
 Per scegliere una di queste azioni, basta selezionare una cartella di destinazione che contenga cartelle create dal programma, poi selezionare una delle cartelle mostrate nella lista di destra e fare tasto destro.
+
+### 2.3 Dimensioni file
+Dopo aver scelto una cartella di destinazione, o una cartella riordinata (che quindi contenga il file nascosto `.fileorg` al suo interno), si può cliccare sul bottone `Dimensioni file` per aprire una nuova finestra. In questa finestra si può:
+* Aprire un file;
+* Aprire il percorso di un file;
+* Eliminare uno o più file.
+
+> Per selezionare più file contemporaneamente, si può usare la combinazione di tasti `CTRL A` oppure tenere selezionare un file, tenere premuto il tasto sinistro e trascinare fino a dove si vuole. Per aprire un file, si può fare doppio click sinistro, premere `Enter` oppure cliccare sul bottone `Apri file`.
 
 ## 3. Aggiornamenti automatici
 Ad ogni avvio verranno cercati aggiornamenti collegandosi a questo link: https://github.com/Kikkiu17/File-organizer-ITA/tags. Il programma chiederà se procedere con l'aggiornamento. Se sì, verrà scaricato il nuovo aggiornamento, il programma poi verrà chiuso e verrà aperto il nuovo.
