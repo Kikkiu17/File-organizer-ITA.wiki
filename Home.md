@@ -3,7 +3,7 @@ Serve aiuto durante l'utilizzo del programma? La risposta è sempre qui!
 
 Per qualsiasi crash/errore o per richieste di funzioni, creare un nuovo thread nella sezione Issues.
 
-_Aggiornato a 4.2_
+_Aggiornato a 4.3_
 ## 1. Operazioni di spostamento/copia/backup
 ### 1.1 Spostamento / Copia
 Lo spostamento e la copia dei file sono le funzioni base e principali del programma.
@@ -58,11 +58,14 @@ Dopo che si è fatta la prima operazione di spostamento / copia, se si seleziona
 
 Per scegliere una di queste azioni, basta selezionare una cartella di destinazione che contenga cartelle create dal programma, poi selezionare una delle cartelle mostrate nella lista di destra e fare tasto destro.
 
-### 2.3 Dimensioni file
-Dopo aver scelto una cartella di destinazione, o una cartella riordinata (che quindi contenga il file nascosto `.fileorg` al suo interno), si può cliccare sul bottone `Dimensioni file` per aprire una nuova finestra. In questa finestra si può:
+### 2.3 Gestione file
+Dopo aver scelto una cartella di destinazione, o una cartella riordinata (che quindi contenga il file nascosto `.fileorg` al suo interno), si può cliccare sul bottone `Gestione file` per aprire una nuova finestra. In questa finestra si può:
+* Cercare un file;
 * Aprire un file;
 * Aprire il percorso di un file;
 * Eliminare uno o più file.
+
+> È possibile premere il tasto `Enter` dopo aver cliccato sul casella di testo per cercare un file. Altrimenti, si può cliccare l'apposito bottone di ricerca. Il bottone di refresh della pagina si trova a fianco di quello di ricerca, _in alto a destra_.
 
 > Per selezionare più file contemporaneamente, si può usare la combinazione di tasti `CTRL A` oppure tenere selezionare un file, tenere premuto il tasto sinistro e trascinare fino a dove si vuole. Per aprire un file, si può fare doppio click sinistro, premere `Enter` oppure cliccare sul bottone `Apri file`.
 
