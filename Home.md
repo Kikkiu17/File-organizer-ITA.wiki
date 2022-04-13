@@ -4,7 +4,7 @@ Serve aiuto durante l'utilizzo del programma? La risposta è sempre qui!
 Per qualsiasi crash/errore o per richieste di funzioni, creare un nuovo thread nella sezione Issues.
 
 _Aggiornato a 4.3_
-## 1. Operazioni di spostamento/copia/backup
+## 1. Operazioni principali
 ### 1.1 Spostamento / Copia
 Lo spostamento e la copia dei file sono le funzioni base e principali del programma.
 * Lo spostamento è auto esplicativo, sposta tutti i file selezionati e visualizzati nella lista, nella cartella di destinazione, senza fare altro.
